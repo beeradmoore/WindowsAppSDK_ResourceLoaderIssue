@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    /*
+    "ResourceLoaderTests (Package)": {
+      "commandName": "MsixPackage"
+    },
+    */
+    "ResourceLoaderTest (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
